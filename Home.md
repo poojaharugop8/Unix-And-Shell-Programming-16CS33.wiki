@@ -4,7 +4,18 @@ COMMAND NAME:
 nano - Nano’s ANOther editor, an enhanced free Pico clone
 
 SYNOPSIS:
+
+The original goal for nano was a complete bug-for-bug compatible emulation of Pico, but nano's current goal is to be as compatible as possible while offering a super set of Pico's functionality. See See Pico Compatibility, for more info.
+
+The usual way to invoke nano is:
+nano [OPTION]... [FILE]
+
+But it is also possible to edit several files in a row. Additionally, the cursor can be put on a desired line number by adding this number with a plus sign before any filename, and even in a desired column by adding it with a comma. So the complete synopsis is:
 nano [OPTIONS] [[+LINE[,COLUMN]] FILE]...
+nano [OPTION]... [[+LINE] FILE]...
+nano [OPTION]... [[+,COLUMN] FILE]...
+
+nano [OPTION]... [[+LINE,COLUMN] FILE]...
 
 DESCRIPTION:
 This manual page briefly documents the nano command.
