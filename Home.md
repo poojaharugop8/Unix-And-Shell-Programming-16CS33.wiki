@@ -27,7 +27,7 @@ GNU nano is a small and friendly text editor. Besides basic text editing, nano o
 
 Command Line Options:
 
--C <dir>, --backupdir=<dir>
+-C<dir>, --backupdir=<dir>
 Set the directory where nano puts unique backup files if file backups are enabled. 
 
 -D, --boldtext
@@ -39,8 +39,9 @@ Convert typed tabs to spaces.
 -F, --multibuffer
 Enable multiple file buffers, if available. 
 
--H, --historylog
-Log search and replace strings to ~/.nano_history, so they can be retrieved in later sessions, if nanorc support is available. 
+-G, --locking                                                                                                                                           
+              Enable vim-style file locking when editing files.
+
 
 OUTPUT:
 
