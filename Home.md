@@ -48,5 +48,3 @@ Enable multiple file buffers, if available.
 Enable vim-style file locking when editing files.
 
 
-OUTPUT:
-
